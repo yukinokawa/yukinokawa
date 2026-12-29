@@ -4,15 +4,13 @@
 
 ## 3D Gaussian Splatting
 
-| 학습한 장면을 렌더링한 결과 | 실제 사진 |
+| 렌더링 결과 | 실제 사진 |
 |:---:|:---:|
 | <img src="https://raw.githubusercontent.com/yukinokawa/3dgs_minimanimo/main/outputs/final_result/renders/00009.png" alt="3D Gaussian Splatting으로 렌더링한 하늘색 트럭"> | <img src="https://raw.githubusercontent.com/yukinokawa/3dgs_minimanimo/main/outputs/final_result/gt/00009.png" alt="같은 시점에서 찍은 하늘색 트럭 사진"> |
 
 Tanks and Temples의 truck 장면을 15,000회 학습하고, 학습에 쓰지 않은 32개 시점으로 평가했습니다. 결과는 PSNR 23.10, SSIM 0.840, LPIPS 0.201입니다.
 
-[코드와 실험 결과 보기](https://github.com/yukinokawa/3dgs_minimanimo)
-
-## 수업과 연구실에서 만든 것
+(https://github.com/yukinokawa/3dgs_minimanimo)
 
 | 프로젝트 | 내용 |
 |:---|:---|
@@ -22,10 +20,6 @@ Tanks and Temples의 truck 장면을 15,000회 학습하고, 학습에 쓰지 �
 | **Fast Motion Deblurring** | Cho & Lee 논문을 C++와 OpenCV로 구현. 사진 한 장에서 Blur Kernel을 추정해 흔들림 복원 |
 | **OpenGL Renderer** | Phong Shading, Normal Mapping, MIPMAP과 인터랙티브 카메라 |
 | **Cloth Simulation** | 20×20 입자와 스프링으로 만든 천. Substep으로 Explicit Euler의 불안정성 완화 |
-
-2026년 여름에는 DGIST VPI Lab 연구인턴으로 Diffusion 기반 Long Video Generation 모델을 비교 실험했습니다.
-
-## 사용해 본 기술
 
 ![C](https://img.shields.io/badge/C-1b3048?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-1b3048?style=flat-square&logo=cplusplus&logoColor=white)
