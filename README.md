@@ -2,13 +2,7 @@
   <img src="./header.svg" width="100%" alt="눈 내리는 강가의 풍경 위에 적힌 cinabro yukinokawa">
 </p>
 
-## About Me
 
-컴퓨터 구조·운영체제와 컴퓨터비전·그래픽스 프로젝트를 통해 소프트웨어의 동작 원리를 학습했습니다. 현재 Java를 공부하며 백엔드 개발로 역량을 확장하고 있습니다.
-
-- **아주대학교** 디지털미디어학과
-- **DGIST VPI Lab** 연구인턴 (2026.07) — 영상 생성 결과의 배경 일관성 및 객체 움직임 분석
-- **SSAFY** 17기 입과 예정
 
 ## Featured Project
 
@@ -41,6 +35,7 @@
 
 **Languages**
 
+![Java](https://img.shields.io/badge/Java-1b3048?style=flat-square&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-1b3048?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-1b3048?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-1b3048?style=flat-square&logo=python&logoColor=white)
@@ -57,6 +52,3 @@
 ![Git](https://img.shields.io/badge/Git-b22c1a?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-b22c1a?style=flat-square&logo=docker&logoColor=white)
 
-**Currently Learning**
-
-![Java](https://img.shields.io/badge/Java-1b3048?style=flat-square&logo=openjdk&logoColor=white)
