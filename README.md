@@ -4,7 +4,7 @@
 
 
 
-## Featured Project
+## Project
 
 ### [3D Gaussian Splatting](https://github.com/yukinokawa/3dgs_minimanimo)
 
@@ -36,9 +36,8 @@
 **Languages**
 
 ![Java](https://img.shields.io/badge/Java-1b3048?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-1b3048?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-1b3048?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-1b3048?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-1b3048?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Libraries & APIs**
 
