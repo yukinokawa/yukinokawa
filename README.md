@@ -2,7 +2,7 @@
   <img src="./header.svg" width="100%" alt="눈 내리는 강가의 풍경 위에 적힌 cinabro yukinokawa">
 </p>
 
-## Featured Project
+## Featured Projects
 
 ### [3D Gaussian Splatting](https://github.com/yukinokawa/3dgs_minimanimo)
 
@@ -15,6 +15,19 @@
 <p align="center">
   공개 데이터셋 Tanks and Temples의 truck 장면, 15,000 iterations<br>
   <b>PSNR ↑</b> 23.10 dB &nbsp;|&nbsp; <b>SSIM ↑</b> 0.8398 &nbsp;|&nbsp; <b>LPIPS ↓</b> 0.2008
+</p>
+
+### [조선 왕위 쟁탈전](https://github.com/yukinokawa/joseon-vercel)
+
+사진 한 장으로 AI가 관상 카드를 만들고, 그 카드로 왕위를 겨루는 모바일 웹 게임입니다. 기획부터 배포까지 혼자 진행했고, 코드는 주로 Claude Code로 작성했습니다. AI 응답이 늦거나 실패해도 게임이 이어지도록 두 번째 모델과 준비된 문구로 대신합니다.
+
+| 시작 | AI가 만든 관상 카드 | 역모 결과 |
+|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/yukinokawa/joseon-vercel/main/docs/images/home.png" width="230" alt="왕과 신하들이 있는 시작 화면"> | <img src="https://raw.githubusercontent.com/yukinokawa/joseon-vercel/main/docs/images/card.png" width="230" alt="표정, 포즈, 소품의 점수가 적힌 관상 카드"> | <img src="https://raw.githubusercontent.com/yukinokawa/joseon-vercel/main/docs/images/duel.png" width="230" alt="도전자와 왕의 점수를 비교한 역모 결과"> |
+
+<p align="center">
+  Next.js, TypeScript, Gemini API, Neon(Postgres), Vercel<br>
+  <a href="https://joseon-vercel.vercel.app"><b>배포된 게임 해 보기</b></a>
 </p>
 
 ## Other Projects
