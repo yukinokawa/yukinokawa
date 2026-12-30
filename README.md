@@ -50,22 +50,35 @@
       <img src="https://img.shields.io/badge/Java-1b3048?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
       <img src="https://img.shields.io/badge/Python-1b3048?style=flat-square&logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/C%2B%2B-1b3048?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+      <img src="https://img.shields.io/badge/GLSL-1b3048?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDJMMS41MDAgMjFoMjF6TTEyIDYuMjAwVjE5SDV6IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4%3D" alt="GLSL">
     </td>
   </tr>
   <tr>
     <th align="left">Libraries &amp; APIs</th>
     <td>
+      <img src="https://img.shields.io/badge/PyTorch-4a6a85?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
       <img src="https://img.shields.io/badge/OpenCV-4a6a85?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
       <img src="https://img.shields.io/badge/OpenGL-4a6a85?style=flat-square&logo=opengl&logoColor=white" alt="OpenGL">
-      <img src="https://img.shields.io/badge/PyTorch-4a6a85?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Database</th>
+    <td>
+      <img src="https://img.shields.io/badge/SQL-4a6a85?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDJDNyAyIDMgMy42IDMgNS41UzcgOSAxMiA5czktMS42IDktMy41UzE3IDIgMTIgMnpNMyA4LjNWMTJjMCAxLjkgNCAzLjUgOSAzLjVzOS0xLjYwMCA5LTMuNTAwVjguMzAwQzE5LjIwMCA5LjkwMCAxNS44MDAgMTAuODAwIDEyIDEwLjgwMFM0LjgwMCA5LjkwMCAzIDguMzAwek0zIDE0LjgwMHYzLjcwMEMzIDIwLjQwMCA3IDIyIDEyIDIyczktMS42MDAgOS0zLjUwMHYtMy43MDBjLTEuODAwIDEuNjAwLTUuMjAwIDIuNTAwLTkgMi41MDBzLTcuMjAwLS45LTktMi41MDB6Ii8%2BPC9zdmc%2B" alt="SQL">
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Tools</th>
+    <td>
+      <img src="https://img.shields.io/badge/Git-b22c1a?style=flat-square&logo=git&logoColor=white" alt="Git">
+      <img src="https://img.shields.io/badge/Docker-b22c1a?style=flat-square&logo=docker&logoColor=white" alt="Docker">
     </td>
   </tr>
   <tr>
     <th align="left">Environment</th>
     <td>
+      <img src="https://img.shields.io/badge/macOS-b22c1a?style=flat-square&logo=apple&logoColor=white" alt="macOS">
       <img src="https://img.shields.io/badge/Linux-b22c1a?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-      <img src="https://img.shields.io/badge/Git-b22c1a?style=flat-square&logo=git&logoColor=white" alt="Git">
-      <img src="https://img.shields.io/badge/Docker-b22c1a?style=flat-square&logo=docker&logoColor=white" alt="Docker">
     </td>
   </tr>
 </table>
