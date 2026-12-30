@@ -2,11 +2,11 @@
   <img src="./header.svg" width="100%" alt="눈 내리는 강가의 풍경 위에 적힌 cinabro yukinokawa">
 </p>
 
-## Featured Projects
+## Projects
 
 ### [3D Gaussian Splatting](https://github.com/yukinokawa/3dgs_minimanimo)
 
-공식 3DGS 구현을 기반으로 데이터 검증, 설정 관리, 학습, 렌더링, 평가를 연결하는 실험 파이프라인을 Python으로 만든 팀 프로젝트입니다. 팀장을 맡았습니다.
+3DGS를 기반으로 데이터 검증, 설정 관리, 학습, 렌더링, 평가를 연결하는 실험 파이프라인을 Python으로 만든 팀 프로젝트입니다.
 
 | 렌더링 결과 | 실제 사진 |
 |:---:|:---:|
@@ -19,7 +19,7 @@
 
 ### [조선 왕위 쟁탈전](https://github.com/yukinokawa/joseon-vercel)
 
-사진 한 장으로 AI가 관상 카드를 만들고, 그 카드로 왕위를 겨루는 모바일 웹 게임입니다. 기획부터 배포까지 혼자 진행했고, 코드는 주로 Claude Code로 작성했습니다. AI 응답이 늦거나 실패해도 게임이 이어지도록 두 번째 모델과 준비된 문구로 대신합니다.
+사진 한 장으로 AI가 관상 카드를 만들고, 그 카드로 왕위를 겨루는 웹 게임입니다. 기획부터 배포까지 혼자 진행했습니다.
 
 | 시작 | AI가 만든 관상 카드 | 역모 결과 |
 |:---:|:---:|:---:|
