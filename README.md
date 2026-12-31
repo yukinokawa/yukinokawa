@@ -37,6 +37,7 @@
 | Systems | **[MIPS&nbsp;Assembler](https://github.com/yukinokawa/computer-architecture/tree/main/mips-assembler)** | C 기반 2-pass assembler, 레이블 주소 수집과 기계어 변환 |
 | | **[Cache&nbsp;Simulator](https://github.com/yukinokawa/computer-architecture/tree/main/cache-simulator)** | I-cache와 D-cache를 모델링해 LRU, FIFO, LFU의 Miss Rate 비교 |
 | | **[Mini&nbsp;Shell](https://github.com/yukinokawa/operating-systems/tree/main/mini-shell)** | fork와 execvp로 명령 실행, 최대 2개의 pipe 연결, cd와 alias 처리 |
+| | **[CPU&nbsp;Scheduling&nbsp;Simulator](https://github.com/yukinokawa/operating-systems/tree/main/cpu-scheduling-simulator)** | SJF, STCF, Aging 정책 구현, 선점과 우선순위 계산 |
 | | **Virtual&nbsp;Memory&nbsp;Simulator** | 3단계 페이지 테이블과 16-entry TLB, Miss와 Page Fault 분석 |
 | Vision | **Fast&nbsp;Motion&nbsp;Deblurring** | Cho & Lee 논문을 C++로 구현, Blur Kernel 추정과 영상 복원 |
 | Graphics | **OpenGL&nbsp;Renderer** | Phong Shading, Normal Mapping, MIPMAP, 인터랙티브 카메라 |
