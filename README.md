@@ -50,6 +50,7 @@
     <td>
       <img src="https://img.shields.io/badge/Java-1b3048?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
       <img src="https://img.shields.io/badge/Python-1b3048?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/C-1b3048?style=flat-square&logo=c&logoColor=white" alt="C">
       <img src="https://img.shields.io/badge/C%2B%2B-1b3048?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
       <img src="https://img.shields.io/badge/GLSL-1b3048?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDJMMS41MDAgMjFoMjF6TTEyIDYuMjAwVjE5SDV6IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiLz48L3N2Zz4%3D" alt="GLSL">
     </td>
