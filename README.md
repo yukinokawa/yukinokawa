@@ -86,7 +86,7 @@
   <tr>
     <th align="left">Database</th>
     <td>
-      <img src="https://img.shields.io/badge/MySQL-4a6a85?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDJDNyAyIDMgMy42IDMgNS41UzcgOSAxMiA5czktMS42IDktMy41UzE3IDIgMTIgMnpNMyA4LjNWMTJjMCAxLjkgNCAzLjUgOSAzLjVzOS0xLjYwMCA5LTMuNTAwVjguMzAwQzE5LjIwMCA5LjkwMCAxNS44MDAgMTAuODAwIDEyIDEwLjgwMFM0LjgwMCA5LjkwMCAzIDguMzAwek0zIDE0LjgwMHYzLjcwMEMzIDIwLjQwMCA3IDIyIDEyIDIyczktMS42MDAgOS0zLjUwMHYtMy43MDBjLTEuODAwIDEuNjAwLTUuMjAwIDIuNTAwLTkgMi41MDBzLTcuMjAwLS45LTktMi41MDB6Ii8%2BPC9zdmc%2B" alt="MySQL">
+      <img src="https://img.shields.io/badge/MySQL-4a6a85?style=flat-square&logo=mysql&logoColor=white&logoSize=auto" alt="MySQL">
     </td>
   </tr>
   <tr>
