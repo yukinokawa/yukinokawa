@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/header-night.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/header.svg" width="100%" alt="눈 내리는 강가의 풍경 위에 적힌 cinabro yukinokawa"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/header-night.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/header.svg" width="100%" alt="눈 내리는 강가의 풍경 위에 적힌 minhyukseo yukinokawa"></picture>
 </p>
 
 ## Projects
@@ -14,7 +14,7 @@
 
 <p align="center">
   공개 데이터셋 Tanks and Temples의 truck 장면, 15,000 iterations<br>
-  <b>PSNR ↑</b> 23.10 dB &nbsp;|&nbsp; <b>SSIM ↑</b> 0.8398 &nbsp;|&nbsp; <b>LPIPS ↓</b> 0.2008
+  <b>PSNR&nbsp;↑</b>&nbsp;23.10&nbsp;dB &nbsp;|&nbsp; <b>SSIM&nbsp;↑</b>&nbsp;0.8398 &nbsp;|&nbsp; <b>LPIPS&nbsp;↓</b>&nbsp;0.2008
 </p>
 
 ### [조선 왕위 쟁탈전](https://github.com/yukinokawa/the-king-of-Joseon)
@@ -26,8 +26,11 @@
 | <img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/home.png" width="254" alt="왕과 신하들이 있는 시작 화면"> | <img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/card.png" width="254" alt="표정, 포즈, 소품의 점수가 적힌 관상 카드"> | <img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/duel.png" width="254" alt="도전자와 왕의 점수를 비교한 역모 결과"> |
 
 <p align="center">
-  Next.js, TypeScript, Gemini API, Neon(Postgres), Vercel<br>
-  <a href="https://joseon-vercel.vercel.app"><b>배포된 게임 해 보기</b></a>
+  Next.js, TypeScript, Gemini API, Neon(Postgres), Vercel
+</p>
+
+<p align="center">
+  <a href="https://joseon-vercel.vercel.app"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/play.svg" width="176" alt="배포된 게임 해 보기"></a>
 </p>
 
 <p align="center">
@@ -37,18 +40,13 @@
 ## Other Projects
 
 <p align="center">
+  <a href="https://github.com/yukinokawa/java-programming/tree/main/simple-chat"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/simple-chat-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/simple-chat-light.svg" width="277" alt="Simple Chat의 구조. client마다 server thread를 하나씩 만들고, 모든 thread가 synchronized로 보호한 writers 목록을 함께 사용"></picture></a>
+  <a href="https://github.com/yukinokawa/database/tree/main/topk-query"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/topk-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/topk-light.svg" width="277" alt="Top-k Query에서 TA가 top-5를 찾으려고 읽은 값의 비율. 2차원 2.9%, 3차원 13.6%, 4차원 28.0%, 5차원 49.5%"></picture></a>
   <a href="https://github.com/yukinokawa/computer-architecture/tree/main/cache-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cache-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cache-light.svg" width="277" alt="Cache Simulator의 D-cache miss rate 막대그래프. LRU 0.474, FIFO 0.548, LFU 0.423"></picture></a>
   <a href="https://github.com/yukinokawa/operating-systems/tree/main/cpu-scheduling-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cpu-scheduling-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cpu-scheduling-light.svg" width="277" alt="CPU Scheduling Simulator의 실행 순서. 긴 프로세스가 연속으로 기다린 최대 시간은 STCF 24, Aging 5"></picture></a>
   <a href="https://github.com/yukinokawa/operating-systems/tree/main/virtual-memory-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/virtual-memory-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/virtual-memory-light.svg" width="277" alt="Virtual Memory Simulator의 TLB miss rate 막대그래프. Zipf 1.5에서 LRU가 RR보다 22% 낮음"></picture></a>
+  <a href="https://github.com/yukinokawa/computer-vision/tree/main/cifar100-skip-connection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cifar100-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cifar100-light.svg" width="277" alt="CIFAR-100 test accuracy 변화. 15 epoch 뒤 skip connection이 있으면 61.4%, 없으면 53.2%"></picture></a>
 </p>
-
-**Systems**
-
-- **[MIPS Assembler](https://github.com/yukinokawa/computer-architecture/tree/main/mips-assembler)**: C 기반 2-pass assembler, 레이블 주소 수집과 기계어 변환
-- **[Cache Simulator](https://github.com/yukinokawa/computer-architecture/tree/main/cache-simulator)**: I-cache와 D-cache를 모델링해 LRU, FIFO, LFU의 Miss Rate 비교
-- **[Mini Shell](https://github.com/yukinokawa/operating-systems/tree/main/mini-shell)**: fork와 execvp로 명령 실행, 최대 2개의 pipe 연결, cd와 alias 처리
-- **[CPU Scheduling Simulator](https://github.com/yukinokawa/operating-systems/tree/main/cpu-scheduling-simulator)**: SJF, STCF, Aging 정책 구현, 선점과 우선순위 계산
-- **[Virtual Memory Simulator](https://github.com/yukinokawa/operating-systems/tree/main/virtual-memory-simulator)**: 3단계 페이지 테이블과 16-entry TLB, Miss와 Page Fault 분석
 
 **Java**
 
@@ -57,6 +55,14 @@
 **Database**
 
 - **[Top-k Query](https://github.com/yukinokawa/database/tree/main/topk-query)**: Fagin, TA, NRA 구현, 정렬된 리스트를 일부만 읽어 전체 탐색과 access 수 비교
+
+**Systems**
+
+- **[MIPS Assembler](https://github.com/yukinokawa/computer-architecture/tree/main/mips-assembler)**: C 기반 2-pass assembler, 레이블 주소 수집과 기계어 변환
+- **[Cache Simulator](https://github.com/yukinokawa/computer-architecture/tree/main/cache-simulator)**: I-cache와 D-cache를 모델링해 LRU, FIFO, LFU의 Miss Rate 비교
+- **[Mini Shell](https://github.com/yukinokawa/operating-systems/tree/main/mini-shell)**: fork와 execvp로 명령 실행, 최대 2개의 pipe 연결, cd와 alias 처리
+- **[CPU Scheduling Simulator](https://github.com/yukinokawa/operating-systems/tree/main/cpu-scheduling-simulator)**: SJF, STCF, Aging 정책 구현, 선점과 우선순위 계산
+- **[Virtual Memory Simulator](https://github.com/yukinokawa/operating-systems/tree/main/virtual-memory-simulator)**: 3단계 페이지 테이블과 16-entry TLB, Miss와 Page Fault 분석
 
 **Vision**
 
