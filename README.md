@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" width="100%" alt="눈 내리는 강가의 풍경 위에 적힌 cinabro yukinokawa">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/header-night.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/header.svg" width="100%" alt="눈 내리는 강가의 풍경 위에 적힌 cinabro yukinokawa"></picture>
 </p>
 
 ## Projects
@@ -17,17 +17,21 @@
   <b>PSNR ↑</b> 23.10 dB &nbsp;|&nbsp; <b>SSIM ↑</b> 0.8398 &nbsp;|&nbsp; <b>LPIPS ↓</b> 0.2008
 </p>
 
-### [조선 왕위 쟁탈전](https://github.com/yukinokawa/joseon-vercel)
+### [조선 왕위 쟁탈전](https://github.com/yukinokawa/the-king-of-Joseon)
 
 이미지 한 장으로 AI가 관상 카드를 만들고, 그 카드로 왕위를 겨루는 웹 게임입니다. 기획부터 배포까지 혼자 진행했습니다.
 
 | 시작 | AI가 만든 관상 카드 | 역모 결과 |
 |:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/yukinokawa/joseon-vercel/main/docs/images/home.png" width="254" alt="왕과 신하들이 있는 시작 화면"> | <img src="https://raw.githubusercontent.com/yukinokawa/joseon-vercel/main/docs/images/card.png" width="254" alt="표정, 포즈, 소품의 점수가 적힌 관상 카드"> | <img src="https://raw.githubusercontent.com/yukinokawa/joseon-vercel/main/docs/images/duel.png" width="254" alt="도전자와 왕의 점수를 비교한 역모 결과"> |
+| <img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/home.png" width="254" alt="왕과 신하들이 있는 시작 화면"> | <img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/card.png" width="254" alt="표정, 포즈, 소품의 점수가 적힌 관상 카드"> | <img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/duel.png" width="254" alt="도전자와 왕의 점수를 비교한 역모 결과"> |
 
 <p align="center">
   Next.js, TypeScript, Gemini API, Neon(Postgres), Vercel<br>
   <a href="https://joseon-vercel.vercel.app"><b>배포된 게임 해 보기</b></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/moonset-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/evening-light.svg" width="100%" alt=""></picture>
 </p>
 
 ## Other Projects
@@ -55,12 +59,16 @@
 - **OpenGL Renderer**: Phong Shading, Normal Mapping, MIPMAP, 인터랙티브 카메라
 - **Cloth Simulation**: 20×20 입자-스프링 모델, Substep으로 Explicit Euler 안정화
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/daybreak-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/moonrise-light.svg" width="100%" alt=""></picture>
+</p>
+
 ## Tech Stack
 
 <table>
   <tr>
-    <th align="left">Languages</th>
-    <td>
+    <th align="left" width="200">Languages</th>
+    <td width="646">
       <img src="https://img.shields.io/badge/Java-1b3048?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
       <img src="https://img.shields.io/badge/Python-1b3048?style=flat-square&logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/C-1b3048?style=flat-square&logo=c&logoColor=white" alt="C">
@@ -99,5 +107,5 @@
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/footer.svg" width="100%" alt="밤이 된 눈 내리는 강가">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/footer-dawn.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/footer.svg" width="100%" alt="눈 내리는 강가"></picture>
 </p>
