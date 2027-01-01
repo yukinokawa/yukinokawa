@@ -52,7 +52,7 @@
 
 **Java**
 
-- **[Java Programming](https://github.com/yukinokawa/java-programming)**: Java 실습 8개, Swing 재생 오류 수정과 socket 기반 다중 client 채팅
+- **[Java Programming](https://github.com/yukinokawa/java-programming)**: Java 실습, Swing 재생 오류 수정과 socket 기반 다중 client 채팅 구현
 
 **Vision**
 
