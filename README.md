@@ -54,6 +54,10 @@
 
 - **[Java Programming](https://github.com/yukinokawa/java-programming)**: Java 실습, Swing 재생 오류 수정과 socket 기반 다중 client 채팅 구현
 
+**Database**
+
+- **[Top-k Query](https://github.com/yukinokawa/database/tree/main/topk-query)**: Fagin, TA, NRA 구현, 정렬된 리스트를 일부만 읽어 전체 탐색과 access 수 비교
+
 **Vision**
 
 - **Fast Motion Deblurring**: Cho & Lee 논문을 C++로 구현, Blur Kernel 추정과 영상 복원
