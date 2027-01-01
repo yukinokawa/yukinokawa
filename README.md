@@ -50,6 +50,10 @@
 - **[CPU Scheduling Simulator](https://github.com/yukinokawa/operating-systems/tree/main/cpu-scheduling-simulator)**: SJF, STCF, Aging 정책 구현, 선점과 우선순위 계산
 - **[Virtual Memory Simulator](https://github.com/yukinokawa/operating-systems/tree/main/virtual-memory-simulator)**: 3단계 페이지 테이블과 16-entry TLB, Miss와 Page Fault 분석
 
+**Java**
+
+- **[Java Programming](https://github.com/yukinokawa/java-programming)**: Java 실습 8개, Swing 재생 오류 수정과 socket 기반 다중 client 채팅
+
 **Vision**
 
 - **Fast Motion Deblurring**: Cho & Lee 논문을 C++로 구현, Blur Kernel 추정과 영상 복원
