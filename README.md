@@ -64,8 +64,7 @@
 
 **Graphics**
 
-- **OpenGL Renderer**: Phong Shading, Normal Mapping, MIPMAP, 인터랙티브 카메라
-- **Cloth Simulation**: 20×20 입자-스프링 모델, Substep으로 Explicit Euler 안정화
+- **Shading Models**: Gooch Shading, GGX 기반 Specular BRDF, Diffuse BRDF, 구 면적광 근사 구현
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/daybreak-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/moonrise-light.svg" width="100%" alt=""></picture>
