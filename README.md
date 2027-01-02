@@ -101,6 +101,7 @@
       <img src="https://img.shields.io/badge/PyTorch-4a6a85?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
       <img src="https://img.shields.io/badge/OpenCV-4a6a85?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
       <img src="https://img.shields.io/badge/OpenGL-4a6a85?style=flat-square&logo=opengl&logoColor=white" alt="OpenGL">
+      <img src="https://img.shields.io/badge/GLSL-4a6a85?style=flat-square&logo=opengl&logoColor=white" alt="GLSL">
     </td>
   </tr>
   <tr>
@@ -109,6 +110,7 @@
       <img src="https://img.shields.io/badge/Git-b22c1a?style=flat-square&logo=git&logoColor=white" alt="Git">
       <img src="https://img.shields.io/badge/Docker-b22c1a?style=flat-square&logo=docker&logoColor=white" alt="Docker">
       <img src="https://img.shields.io/badge/Linux-b22c1a?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+      <img src="https://img.shields.io/badge/Vercel-b22c1a?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
     </td>
   </tr>
 </table>
