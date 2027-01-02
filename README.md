@@ -64,6 +64,8 @@
 - **[Java Programming](https://github.com/yukinokawa/java-programming)**: Java 실습, Swing 재생 오류 수정과 socket 기반 다중 client 채팅 구현
 - **[MIPS Assembler](https://github.com/yukinokawa/computer-architecture/tree/main/mips-assembler)**: C 기반 2-pass assembler, 레이블 주소 수집과 기계어 변환
 - **[Mini Shell](https://github.com/yukinokawa/operating-systems/tree/main/mini-shell)**: fork와 execvp로 명령 실행, 최대 2개의 pipe 연결, cd와 alias 처리
+- **[Fast Motion Deblurring](https://github.com/yukinokawa/computer-vision/tree/main/fast-motion-deblurring)**: Cho & Lee 논문을 C++로 구현, Blur Kernel 추정과 영상 복원
+- **[Shading Models](https://github.com/yukinokawa/computer-graphics)**: Gooch Shading, GGX 기반 Specular BRDF, Diffuse BRDF, 구 면적광 근사 구현
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/daybreak-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/moonrise-light.svg" width="100%" alt=""></picture>
