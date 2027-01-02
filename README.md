@@ -67,7 +67,7 @@
 **Vision**
 
 - **[CIFAR-100 Skip Connection](https://github.com/yukinokawa/computer-vision/tree/main/cifar100-skip-connection)**: PyTorch 학습 코드의 버그 수정과 CNN 개선, skip connection 유무에 따른 정확도 비교
-- **Fast Motion Deblurring**: Cho & Lee 논문을 C++로 구현, Blur Kernel 추정과 영상 복원
+- **[Fast Motion Deblurring](https://github.com/yukinokawa/computer-vision/tree/main/fast-motion-deblurring)**: Cho & Lee 논문을 C++로 구현, Blur Kernel 추정과 영상 복원
 
 **Graphics**
 
