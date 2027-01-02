@@ -4,6 +4,35 @@
 
 ## Projects
 
+### [조선 왕위 쟁탈전](https://github.com/yukinokawa/the-king-of-Joseon)
+
+이미지 한 장으로 AI가 관상 카드를 만들고, 그 카드로 왕위를 겨루는 웹 게임입니다. 기획부터 배포까지 혼자 진행했습니다. AI 응답이 실패하거나 2.5초 넘게 걸리면 다른 모델에도 요청하고, 방명록은 Postgres에 저장합니다.
+
+<table>
+  <thead>
+  <tr>
+    <th width="282">시작</th>
+    <th width="282">관상 카드</th>
+    <th width="282">역모 결과</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/home.png" width="200" alt="왕과 신하들이 있는 시작 화면"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/card.png" width="200" alt="표정, 포즈, 소품의 점수가 적힌 관상 카드"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/duel.png" width="200" alt="도전자와 왕의 점수를 비교한 역모 결과"></td>
+  </tr>
+  </tbody>
+</table>
+
+<p align="center">
+  Next.js, TypeScript, Gemini API, Neon(Postgres), Vercel
+</p>
+
+<p align="center">
+  <a href="https://joseon-vercel.vercel.app"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/play.svg" width="176" alt="배포된 게임 해 보기"></a>
+</p>
+
 ### [3D Gaussian Splatting](https://github.com/yukinokawa/3dgs_minimanimo)
 
 3DGS를 기반으로 데이터 검증, 설정 관리, 학습, 렌더링, 평가를 연결하는 실험 파이프라인을 Python으로 만든 팀 프로젝트입니다.
@@ -14,23 +43,7 @@
 
 <p align="center">
   공개 데이터셋 Tanks and Temples의 truck 장면, 15,000 iterations<br>
-  <b>PSNR&nbsp;↑</b>&nbsp;23.10&nbsp;dB &nbsp;|&nbsp; <b>SSIM&nbsp;↑</b>&nbsp;0.8398 &nbsp;|&nbsp; <b>LPIPS&nbsp;↓</b>&nbsp;0.2008
-</p>
-
-### [조선 왕위 쟁탈전](https://github.com/yukinokawa/the-king-of-Joseon)
-
-이미지 한 장으로 AI가 관상 카드를 만들고, 그 카드로 왕위를 겨루는 웹 게임입니다. 기획부터 배포까지 혼자 진행했습니다.
-
-| 시작 | AI가 만든 관상 카드 | 역모 결과 |
-|:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/home.png" width="254" alt="왕과 신하들이 있는 시작 화면"> | <img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/card.png" width="254" alt="표정, 포즈, 소품의 점수가 적힌 관상 카드"> | <img src="https://raw.githubusercontent.com/yukinokawa/the-king-of-Joseon/main/docs/images/duel.png" width="254" alt="도전자와 왕의 점수를 비교한 역모 결과"> |
-
-<p align="center">
-  Next.js, TypeScript, Gemini API, Neon(Postgres), Vercel
-</p>
-
-<p align="center">
-  <a href="https://joseon-vercel.vercel.app"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/play.svg" width="176" alt="배포된 게임 해 보기"></a>
+  <b>PSNR&nbsp;↑</b>&nbsp;23.10&nbsp;dB &emsp; <b>SSIM&nbsp;↑</b>&nbsp;0.8398 &emsp; <b>LPIPS&nbsp;↓</b>&nbsp;0.2008
 </p>
 
 <p align="center">
@@ -46,32 +59,14 @@
   <a href="https://github.com/yukinokawa/operating-systems/tree/main/cpu-scheduling-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cpu-scheduling-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cpu-scheduling-light.svg" width="277" alt="CPU Scheduling Simulator의 실행 순서. 긴 프로세스가 연속으로 기다린 최대 시간은 STCF 24, Aging 5"></picture></a>
   <a href="https://github.com/yukinokawa/operating-systems/tree/main/virtual-memory-simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/virtual-memory-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/virtual-memory-light.svg" width="277" alt="Virtual Memory Simulator의 TLB miss rate 막대그래프. Zipf 1.5에서 LRU가 RR보다 22% 낮음"></picture></a>
   <a href="https://github.com/yukinokawa/computer-vision/tree/main/cifar100-skip-connection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cifar100-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/cifar100-light.svg" width="277" alt="CIFAR-100 test accuracy 변화. 15 epoch 뒤 skip connection이 있으면 61.4%, 없으면 53.2%"></picture></a>
+  <a href="https://github.com/yukinokawa/computer-vision/tree/main/fast-motion-deblurring"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/deblurring-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/deblurring-light.svg" width="277" alt="Fast Motion Deblurring의 결과. 합성 커널로 흐리게 만든 발사대 사진과 복원한 사진"></picture></a>
+  <a href="https://github.com/yukinokawa/computer-graphics/tree/main/gooch-shading"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/gooch-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/gooch-light.svg" width="277" alt="Gooch Shading의 결과. Blinn-Phong에서 어둡게 묻힌 면이 Gooch에서는 파란색으로 보임"></picture></a>
+  <a href="https://github.com/yukinokawa/computer-graphics/tree/main/area-light-shading"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/area-light-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/area-light-light.svg" width="277" alt="Area Light Shading의 결과. 구 면적광으로 비춘 용 모델"></picture></a>
 </p>
 
-**Java**
-
 - **[Java Programming](https://github.com/yukinokawa/java-programming)**: Java 실습, Swing 재생 오류 수정과 socket 기반 다중 client 채팅 구현
-
-**Database**
-
-- **[Top-k Query](https://github.com/yukinokawa/database/tree/main/topk-query)**: Fagin, TA, NRA 구현, 정렬된 리스트를 일부만 읽어 전체 탐색과 access 수 비교
-
-**Systems**
-
 - **[MIPS Assembler](https://github.com/yukinokawa/computer-architecture/tree/main/mips-assembler)**: C 기반 2-pass assembler, 레이블 주소 수집과 기계어 변환
-- **[Cache Simulator](https://github.com/yukinokawa/computer-architecture/tree/main/cache-simulator)**: I-cache와 D-cache를 모델링해 LRU, FIFO, LFU의 Miss Rate 비교
 - **[Mini Shell](https://github.com/yukinokawa/operating-systems/tree/main/mini-shell)**: fork와 execvp로 명령 실행, 최대 2개의 pipe 연결, cd와 alias 처리
-- **[CPU Scheduling Simulator](https://github.com/yukinokawa/operating-systems/tree/main/cpu-scheduling-simulator)**: SJF, STCF, Aging 정책 구현, 선점과 우선순위 계산
-- **[Virtual Memory Simulator](https://github.com/yukinokawa/operating-systems/tree/main/virtual-memory-simulator)**: 3단계 페이지 테이블과 16-entry TLB, Miss와 Page Fault 분석
-
-**Vision**
-
-- **[CIFAR-100 Skip Connection](https://github.com/yukinokawa/computer-vision/tree/main/cifar100-skip-connection)**: PyTorch 학습 코드의 버그 수정과 CNN 개선, skip connection 유무에 따른 정확도 비교
-- **[Fast Motion Deblurring](https://github.com/yukinokawa/computer-vision/tree/main/fast-motion-deblurring)**: Cho & Lee 논문을 C++로 구현, Blur Kernel 추정과 영상 복원
-
-**Graphics**
-
-- **[Shading Models](https://github.com/yukinokawa/computer-graphics)**: Gooch Shading, GGX 기반 Specular BRDF, Diffuse BRDF, 구 면적광 근사 구현
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/daybreak-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/moonrise-light.svg" width="100%" alt=""></picture>
@@ -83,10 +78,10 @@
   <tr>
     <th align="left" width="200">Languages</th>
     <td width="646">
-      <img src="https://img.shields.io/badge/Java-1b3048?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-      <img src="https://img.shields.io/badge/Python-1b3048?style=flat-square&logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/C-1b3048?style=flat-square&logo=c&logoColor=white" alt="C">
-      <img src="https://img.shields.io/badge/C%2B%2B-1b3048?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+      <img src="https://img.shields.io/badge/Java-b22c1a?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+      <img src="https://img.shields.io/badge/Python-b22c1a?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/C-b22c1a?style=flat-square&logo=c&logoColor=white" alt="C">
+      <img src="https://img.shields.io/badge/C%2B%2B-b22c1a?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
     </td>
   </tr>
   <tr>
@@ -107,10 +102,10 @@
   <tr>
     <th align="left">Tools</th>
     <td>
-      <img src="https://img.shields.io/badge/Git-b22c1a?style=flat-square&logo=git&logoColor=white" alt="Git">
-      <img src="https://img.shields.io/badge/Docker-b22c1a?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-      <img src="https://img.shields.io/badge/Linux-b22c1a?style=flat-square&logo=linux&logoColor=white" alt="Linux">
-      <img src="https://img.shields.io/badge/Vercel-b22c1a?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+      <img src="https://img.shields.io/badge/Git-1b3048?style=flat-square&logo=git&logoColor=white" alt="Git">
+      <img src="https://img.shields.io/badge/Docker-1b3048?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/Linux-1b3048?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+      <img src="https://img.shields.io/badge/Vercel-1b3048?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
     </td>
   </tr>
 </table>
