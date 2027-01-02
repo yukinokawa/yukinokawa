@@ -2,19 +2,14 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/header-night.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/header.svg" width="100%" alt="눈 내리는 강가의 풍경 위에 적힌 minhyukseo yukinokawa"></picture>
 </p>
 
-<p align="center">
-  <b>Software Development · Computer Vision · Computer Graphics</b><br>
-  소프트웨어의 동작 원리를 이해하고, 직접 구현하며 결과를 검증합니다.
-</p>
-
-## Selected Projects
+## Projects
 
 ### [조선 왕위 쟁탈전](https://github.com/yukinokawa/the-king-of-Joseon)
 
-이미지 한 장을 AI 관상 카드로 변환하고, 카드로 왕위를 겨루는 웹 게임입니다. 기획부터 배포까지 단독으로 진행했습니다.
+이미지 한 장으로 AI가 관상 카드를 만들고, 그 카드로 왕위를 겨루는 웹 게임입니다. 기획부터 배포까지 혼자 진행했습니다.
 
-- AI 응답이 실패하거나 2.5초를 초과하면 다른 모델에도 요청
-- PostgreSQL을 사용한 방명록 데이터 저장
+- AI 응답이 실패하거나 2.5초 넘게 걸리면 다른 모델에도 요청
+- 방명록은 Postgres에 저장
 
 `Next.js` `TypeScript` `Gemini API` `Neon(Postgres)` `Vercel`
 
@@ -39,7 +34,7 @@
 
 ### [3D Gaussian Splatting](https://github.com/yukinokawa/3dgs_minimanimo)
 
-3D Gaussian Splatting 기반의 3D 재구성 팀 프로젝트입니다. 데이터 검증부터 설정 관리, 학습, 렌더링, 평가까지 연결하는 Python 실험 파이프라인을 구현했습니다.
+3DGS를 기반으로 데이터 검증, 설정 관리, 학습, 렌더링, 평가를 연결하는 실험 파이프라인을 Python으로 만든 팀 프로젝트입니다.
 
 `Python` `PyTorch` `CUDA`
 
@@ -56,7 +51,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/moonset-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/evening-light.svg" width="100%" alt=""></picture>
 </p>
 
-## Technical Projects
+## Other Projects
 
 <p align="center">
   <a href="https://github.com/yukinokawa/java-programming/tree/main/simple-chat"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/simple-chat-dark.svg"><img src="https://raw.githubusercontent.com/yukinokawa/yukinokawa/main/assets/simple-chat-light.svg" width="418" alt="Simple Chat의 구조. client마다 server thread를 하나씩 만들고, 모든 thread가 synchronized로 보호한 writers 목록을 함께 사용"></picture></a>
@@ -83,44 +78,34 @@
   <tr>
     <th align="left" width="200">Languages</th>
     <td width="646">
-      <img src="https://img.shields.io/badge/Java-b22c1a?style=flat-square&logo=openjdk&logoColor=white" height="22" alt="Java">
-      <img src="https://img.shields.io/badge/Python-b22c1a?style=flat-square&logo=python&logoColor=white" height="22" alt="Python">
-      <img src="https://img.shields.io/badge/C-b22c1a?style=flat-square&logo=c&logoColor=white" height="22" alt="C">
-      <img src="https://img.shields.io/badge/C%2B%2B-b22c1a?style=flat-square&logo=cplusplus&logoColor=white" height="22" alt="C++">
-      <img src="https://img.shields.io/badge/TypeScript-b22c1a?style=flat-square&logo=typescript&logoColor=white" height="22" alt="TypeScript">
-    </td>
-  </tr>
-  <tr>
-    <th align="left">Web</th>
-    <td>
-      <img src="https://img.shields.io/badge/Next.js-4a6a85?style=flat-square&logo=nextdotjs&logoColor=white" height="22" alt="Next.js">
-      <img src="https://img.shields.io/badge/Gemini%20API-4a6a85?style=flat-square" height="22" alt="Gemini API">
-      <img src="https://img.shields.io/badge/Vercel-4a6a85?style=flat-square&logo=vercel&logoColor=white" height="22" alt="Vercel">
+      <img src="https://img.shields.io/badge/Java-b22c1a?style=flat-square&logo=openjdk&logoColor=white" height="24" alt="Java">
+      <img src="https://img.shields.io/badge/Python-b22c1a?style=flat-square&logo=python&logoColor=white" height="24" alt="Python">
+      <img src="https://img.shields.io/badge/C-b22c1a?style=flat-square&logo=c&logoColor=white" height="24" alt="C">
+      <img src="https://img.shields.io/badge/C%2B%2B-b22c1a?style=flat-square&logo=cplusplus&logoColor=white" height="24" alt="C++">
     </td>
   </tr>
   <tr>
     <th align="left">Database</th>
     <td>
-      <img src="https://img.shields.io/badge/MySQL-4a6a85?style=flat-square&logo=mysql&logoColor=white" height="22" alt="MySQL">
-      <img src="https://img.shields.io/badge/PostgreSQL-4a6a85?style=flat-square&logo=postgresql&logoColor=white" height="22" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/MySQL-4a6a85?style=flat-square&logo=mysql&logoColor=white&logoSize=auto" height="24" alt="MySQL">
     </td>
   </tr>
   <tr>
-    <th align="left">AI &amp; Graphics</th>
+    <th align="left">Libraries &amp; APIs</th>
     <td>
-      <img src="https://img.shields.io/badge/PyTorch-4a6a85?style=flat-square&logo=pytorch&logoColor=white" height="22" alt="PyTorch">
-      <img src="https://img.shields.io/badge/OpenCV-4a6a85?style=flat-square&logo=opencv&logoColor=white" height="22" alt="OpenCV">
-      <img src="https://img.shields.io/badge/OpenGL-4a6a85?style=flat-square&logo=opengl&logoColor=white" height="22" alt="OpenGL">
-      <img src="https://img.shields.io/badge/GLSL-4a6a85?style=flat-square&logo=opengl&logoColor=white" height="22" alt="GLSL">
-      <img src="https://img.shields.io/badge/CUDA-4a6a85?style=flat-square&logo=nvidia&logoColor=white" height="22" alt="CUDA">
+      <img src="https://img.shields.io/badge/PyTorch-4a6a85?style=flat-square&logo=pytorch&logoColor=white" height="24" alt="PyTorch">
+      <img src="https://img.shields.io/badge/OpenCV-4a6a85?style=flat-square&logo=opencv&logoColor=white" height="24" alt="OpenCV">
+      <img src="https://img.shields.io/badge/OpenGL-4a6a85?style=flat-square&logo=opengl&logoColor=white" height="24" alt="OpenGL">
+      <img src="https://img.shields.io/badge/GLSL-4a6a85?style=flat-square&logo=opengl&logoColor=white" height="24" alt="GLSL">
     </td>
   </tr>
   <tr>
     <th align="left">Tools</th>
     <td>
-      <img src="https://img.shields.io/badge/Git-1b3048?style=flat-square&logo=git&logoColor=white" height="22" alt="Git">
-      <img src="https://img.shields.io/badge/Docker-1b3048?style=flat-square&logo=docker&logoColor=white" height="22" alt="Docker">
-      <img src="https://img.shields.io/badge/Linux-1b3048?style=flat-square&logo=linux&logoColor=white" height="22" alt="Linux">
+      <img src="https://img.shields.io/badge/Git-1b3048?style=flat-square&logo=git&logoColor=white" height="24" alt="Git">
+      <img src="https://img.shields.io/badge/Docker-1b3048?style=flat-square&logo=docker&logoColor=white" height="24" alt="Docker">
+      <img src="https://img.shields.io/badge/Linux-1b3048?style=flat-square&logo=linux&logoColor=white" height="24" alt="Linux">
+      <img src="https://img.shields.io/badge/Vercel-1b3048?style=flat-square&logo=vercel&logoColor=white" height="24" alt="Vercel">
     </td>
   </tr>
 </table>
